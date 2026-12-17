@@ -3,6 +3,10 @@
   src: url('/fonts/nasin-nanpa-4.0.2.otf')  format('opentype');
 }
 
+.tpfont {
+  font-family: nasin-nanpa;
+}
+
 .squarething {
     display: flex;
   text-align: center;
@@ -32,5 +36,12 @@ h1 {
 
 .justify {
   text-align: justify;
+  width: 40%;
+}
+
+/* aw man i didnt have to use this */
+.justifyright {
+  text-align: justify;
+  margin-left: auto;
   width: 40%;
 }
