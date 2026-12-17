@@ -1,0 +1,23 @@
+@font-face {
+  font-family: nasin-nanpa;
+  src: url('/fonts/nasin-nanpa-4.0.2.otf')  format('opentype');
+}
+
+.squarething {
+    display: flex;
+  text-align: center;
+  color: hsl(0, 0%, 0%);
+  align-items: right;
+  justify-content: right;
+}
+.squarething div {
+    border: 5px solid #000000;
+  outline-color: #000000;
+  margin: 10px;
+  padding: 20px;
+  font-size: 24px;
+}
+
+body {
+    background-color: rgb(200, 200, 200);
+}
