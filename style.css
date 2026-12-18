@@ -40,6 +40,11 @@ h1 {
   width: 40%;
 }
 
+.justifyp p {
+  text-align: justify;
+  width: 40%;
+}
+
 /* aw man i didnt have to use this */
 .justifyright {
   text-align: justify;
