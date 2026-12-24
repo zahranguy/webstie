@@ -14,7 +14,29 @@
 <hr>
 <h2>What is your name?</h2>
 <p>Zahran, pronounced /ˈzah.ɾan/ or /ˈza.ɾan/ <span style="color: red;"> not /zɑ.ɹən/ </span> (actually i dont really care but shh) </p>
-<p class="tpfont">toki pona la nimi mi li jan [kasi=,,,,kule=,,,,] <span style="color: red;">li jan [sama=,,lanpan,,,=] ala.</span></p>
+<p id="SitelenPona" class="tpfont">toki pona la nimi mi li jan [kasi=,,,,kule=,,,,] <span style="color: red;">li jan [sama=,,lanpan,,,=] ala.</span></p>
+<!-- 2. The button to trigger the change -->
+<button id="change-btn">Change to Latin</button>
+
+<script>
+  const textElement = document.getElementById("SitelenPona");
+  const button = document.getElementById("change-btn");
+
+  // im sure you can read this future me you're not a dumbass
+  button.addEventListener("click", () => {
+  if (textElement.classList.contains("tpfont")) {
+    textElement.innerHTML = 'toki pona la, nimi mi li jan Kasikule <span style="color: red;">li jan Salan ala</span>';
+    textElement.classList.remove("tpfont");
+    button.textContent = "Change to Sitelen Pona"
+  } else {
+    textElement.innerHTML = 'toki pona la nimi mi li jan [kasi=,,,,kule=,,,,] <span style="color: red;">li jan [sama=,,lanpan,,,=] ala.</span>';
+    textElement.classList.add("tpfont");
+    button.textContent = "Change to Latin"
+  }
+});
+
+</script>
+
 <hr>
 <h2>Why does this website look so bad?</h2>
 <p>I'm not good at html, css, etc, and also its kinda on purpose</p>
@@ -23,4 +45,9 @@
 <p>I don't really want people to know all my socials after
      going onto one website, but if you find them anyways 
      then idc</p>
+<hr>
+<h2>What are you currently doing? (as of 24-12-2026)</h2>
+<p>Learning Tok Pisin and just chilling
+    and playing games, I dont really have any plans other
+than that</p>
 <hr>
