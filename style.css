@@ -51,3 +51,19 @@ h1 {
   margin-left: auto;
   width: 40%;
 }
+
+.toprightimg {
+  position:absolute; 
+  /* put in the top part urself */
+  right:10px;
+}
+
+.topleftimg {
+  position:absolute; 
+  /* pun in the top part urself */
+  left:10px;
+}
+
+.smallText {
+    font-size: 0.85em;
+}
